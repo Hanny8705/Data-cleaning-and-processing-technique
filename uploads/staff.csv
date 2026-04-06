@@ -1,0 +1,11 @@
+Name,Age,Salary,Gender,Department,JoinDate
+Robert Taylor,40,80000,Male,engineering,2012-07-22
+Maria Martinez,27,47000,Female,marketing,2021-09-15
+James White,33,,male,HR,2019-04-18
+Patricia Harris,38,62000,female,engineering,2016-11-08
+David Clark,,53000,Male,SALES,2020-08-25
+Jennifer Lewis,29,49000,Female,marketing,2021-01-30
+Michael Walker,42,71000,male,Engineering,2014-03-12
+Linda Hall,36,,female,HR,2017-07-19
+Richard Allen,31,56000,Male,SALES,2019-10-22
+Susan Young,34,59000,Female,engineering,2018-06-14
